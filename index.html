@@ -1,236 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>AlgChemistry</title>
-<meta name="description" content="Science for Human Evolution. Your health depends on the balance between your cells and the bacteria within you. We work with that balance.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://algchemistry.com/">
-<meta property="og:title" content="AlgChemistry">
-<meta property="og:description" content="Science for Human Evolution. Your health depends on the balance between your cells and the bacteria within you. We work with that balance.">
-<meta property="og:image" content="https://algchemistry.com/images/share.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="AlgChemistry coat of arms with the tagline Science for Human Evolution">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="images/icon.png">
+
 <style>
-@font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cinzel-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cinzel-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Cinzel';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cinzel-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Cinzel';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cinzel-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/cormorant-garamond-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
 
-:root{
-  --paber:#FEFDF9;           /* paber: tekst tumedal pinnal */
-  --sygav:#0B1B3D;           /* tekst ja tume pind */
-  --kesk:#42659E;            /* sildid ja lingid */
-  --hele:#E1EBF5;            /* hele pind */
-  --kuld:#E6B269;            /* ornament ja peenjooned */
-
-  --serif:'Cormorant Garamond', Georgia, serif;
-  --logo:'Cinzel', Georgia, serif;   /* logo kiri: sildid, kolm fookust koos rooma numbritega, autoririda */
-  /* kirjaredel: väide 22 · tekst 20 · silt 16 px */
-  --tekst:1.25rem;  --rida:1.575rem;   /* reavahe 25,2 px kogu tekstil, sama mis fookustel 18 px × 1,4 */
-  --lause:1.375rem;
-  --silt:1rem;
-  --vahe:clamp(3rem, 5vw, 4.5rem);
-}
-
-*{box-sizing:border-box}
-html{background:var(--sygav)}
 body{
-  margin:0;
-  background:var(--paber);
-  color:var(--sygav);
-  font-family:var(--serif);
-  font-weight:400;
-  font-size:var(--tekst);
-  line-height:var(--rida);
-  font-variant-numeric:oldstyle-nums;
-  text-rendering:optimizeLegibility;
-}
-::selection{background:#D6E8F8; color:var(--sygav)}
-img{display:block; max-width:100%}
-p{margin:0; text-wrap:pretty}
-a{color:inherit}
-
-.raam{max-width:76rem; margin:0 auto; padding-inline:clamp(1rem, 5vw, 4rem)}
-.kesk{max-width:36em; margin-inline:auto; text-align:center}
-.kesk p, .lause{text-wrap:balance}
-/* rütm: iga teksti-vahe on kordaja kirjasuurusest, nii et vahed liiguvad kirjaga kaasa */
-.kesk p + p{margin-top:var(--tekst)}
-.kesk p + .silt{margin-top:calc(var(--tekst) * 1.8)}
-
-.silt{
-  font-family:var(--logo);
-  font-size:var(--silt);
-  line-height:1.15;
-  font-weight:400;
-  letter-spacing:.18em;
-  text-transform:uppercase;
-  color:var(--kesk);
-  font-variant-numeric:lining-nums;
-}
-.sygav .silt{color:var(--kuld); white-space:nowrap}
-#fookus .raam > .kesk:first-child{max-width:none; text-wrap:balance}
-@media (max-width:60rem){ .sygav .silt{white-space:normal} }
-
-/* ornament: logo vahejoon vektorina (vahejoon.svg), sama laiusega kui joon päise logos */
-.orn{display:block; width:20.19rem; max-width:100%; height:auto; margin-inline:auto}
-
-/* päis: logo keskel, tumedal pinnal; kõrgus on konstant igal ekraanil — 35rem (560 px) */
-header{background:var(--sygav); color:var(--paber)}
-.avang{text-align:center; padding-top:5.5rem; padding-bottom:3.5rem}
-.avang img{height:26rem; width:auto; margin-inline:auto}
-/* telefonis ja tahvlis on logo 10 % väiksem (26 -> 23,4 rem); vabanenud 2,6 rem läheb pooleks üles ja alla, päis jääb 35 rem kõrguseks */
-@media (max-width:56rem){ .avang{padding-top:6.8rem; padding-bottom:4.8rem} .avang img{height:23.4rem} }
-
-/* pinnad: tume · hele · tume · hele · tume */
-section{padding-block:var(--vahe)}
-.paber{background:var(--paber)}
-.hele{background:var(--hele)}
-.sygav{background:var(--sygav); color:var(--paber)}
-
-/* plokk 1 ja 2: üks tervik heledal pinnal; kaks avalauset koos, ornament nende järel */
-#keha{padding-bottom:0}
-#keha .orn{margin-top:2.5rem}
-.lause{font-size:var(--lause); line-height:var(--rida); max-width:24em; margin-inline:auto}
-.kesk .lause + .lause{margin-top:calc(var(--tekst) * 1.3)}
-#suu{padding-top:2.5rem}
-
-/* plokk 3: kolm asja kõrvuti, rooma numbrid kullas */
-.kolm{
-  list-style:none; margin:2.5rem auto; padding:0;
-  display:grid; grid-template-columns:repeat(3, 1fr); gap:1.5rem;
-  max-width:49rem; text-align:center;
-}
-.kolm li{font-family:var(--logo); font-size:1.125rem; line-height:var(--rida); text-transform:uppercase; text-wrap:balance; padding-inline:.5rem}
-.kolm .ph{text-transform:none}
-.kolm{counter-reset:asi}
-.kolm li{counter-increment:asi}
-.kolm li::before{content:counter(asi, upper-roman); display:block; font-family:var(--logo); font-size:var(--silt); font-weight:400; letter-spacing:.18em; color:var(--kuld); margin-bottom:calc(var(--tekst) * .7); line-height:1}
-/* fookused 18 px; „The remineralization“ vajab 221 px, veerg on 229 px; kolm veergu alates 56 rem laiusest */
-@media (max-width:56rem){
-  .kolm{grid-template-columns:1fr; gap:1.5rem}
+    margin:0;
+    background:#ffffff;
+    color:#222;
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
 }
 
-/* plokk 4 ja 5: üks hele pind */
-#toode{padding-bottom:calc(var(--vahe) * .5)}
-#contact{padding-top:calc(var(--vahe) * .75)}
-.algus{font-size:var(--lause); line-height:var(--rida); max-width:24em; margin-inline:auto}
-.aeg{display:block; color:var(--sygav); line-height:var(--rida); font-weight:500}
-.riik{white-space:nowrap}
-.kaardid{
-  max-width:68rem; margin-inline:auto;
-  border-top:1px solid var(--kuld);
-  padding-top:clamp(2rem, 4vw, 3rem);
-  display:grid; grid-template-columns:repeat(4, 1fr); gap:2.5rem 1rem;
-  text-align:center;
+.container{
+    text-align:center;
 }
-@media (max-width:56rem){ .kaardid{grid-template-columns:repeat(2, 1fr)} }
-/* kaardi pilt 640 x 520: kuvatakse ala x 65-575, y 38-458, kus on kõigi nelja kaardi sisu; tühi taust jääb raamist välja. Kaart täidab veeru; nimi on arvutis umbes 20 px */
-a.kaart{display:block; position:relative; overflow:hidden; width:100%; max-width:18rem; margin-inline:auto; aspect-ratio:510 / 420}
-.kaart img{position:absolute; width:125.4902%; max-width:none; height:auto; left:-12.7451%; top:-9.0476%}
-@media (max-width:34rem){ .kaardid{grid-template-columns:1fr; gap:2.75rem} }
 
+h1{
+    font-size:48px;
+    font-weight:600;
+    margin-bottom:50px;
+}
 
-/* plokk 6: nimi, vahejoon ja tunnuslause Cinzelis nagu logol; proportsioonid logo järgi (nimi ja tunnuslause 94 % joone laiusest) */
-.vapp{text-align:center; padding-block:var(--vahe)}
-.sonamark{font-family:var(--logo); color:var(--kuld); font-size:1.884rem; line-height:1; letter-spacing:.02em}
-.sonamark-joon{display:block; width:16.15rem; max-width:100%; height:auto; margin:0 auto .28rem}
-.tunnus{font-family:var(--logo); color:var(--kuld); font-size:.728rem; line-height:1; letter-spacing:.16em; text-transform:lowercase}
-.autor{margin-top:2.5rem; letter-spacing:.2em}
-.vapp .autor{margin-top:2rem; color:var(--kuld); font-size:.6875rem; text-transform:none}
+h2{
+    font-size:24px;
+    font-weight:300;
+    letter-spacing:3px;
+}
+
+.contact{
+    margin-top:60px;
+    line-height:2;
+}
+
+a{
+    color:#222;
+    text-decoration:none;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
 </style>
+
 </head>
+
 <body>
 
-<header>
-  <div class="avang">
-    <div class="raam">
-      <img src="images/logo.webp" alt="AlgChemistry" width="666" height="833">
-    </div>
-  </div>
-</header>
+<div class="container">
 
-<main>
+<h1>AlgChemistry</h1>
 
-  <section id="keha" class="hele">
-    <div class="raam">
-      <div class="kesk">
-        <p class="lause">Your health depends on the balance between your cells and the bacteria that live within you.</p>
-        <p class="lause">We work with that balance.<br>For a longer, better, and happier life.</p>
-      </div>
-      <img class="orn" src="images/vahejoon.svg" alt="" width="323" height="19">
-    </div>
-  </section>
+<h2>Coming Soon</h2>
 
-  <section id="suu" class="hele">
-    <div class="raam">
-      <div class="kesk">
-        <p>Your mouth holds a living community of its own, and you visit it twice a day. That makes it the best place to begin.</p>
-        <p>In 2026, researchers found a way to estimate your biological age from the microbiome in your mouth. What it shows changes, as you do.</p>
-      </div>
-    </div>
-  </section>
+<div class="contact">
 
-  <section id="fookus" class="sygav">
-    <div class="raam">
-      <div class="kesk">
-        <span class="silt">In oral care we focus on three main things<br>that influence each other:</span>
-      </div>
-      <ul class="kolm">
-        <li>The microbiome<br>of your mouth</li>
-        <li>The <span class="ph">pH</span><br>it lives in</li>
-        <li>The remineralization<br>of your teeth</li>
-      </ul>
-      <div class="kesk">
-        <p>A mouth in balance works for the whole body, year after year.<br>Your mouth is a cornerstone of longevity.</p>
-      </div>
-    </div>
-  </section>
+<p><strong>Contact</strong></p>
 
-  <section id="toode" class="hele">
-    <div class="raam">
-      <div class="kesk">
-        <p class="algus">Oral care is where we start.</p>
-        <p>Our first line brings AM and PM toothpastes and a daily oral spray.</p>
-        <span class="silt aeg">Available in mid-2027, <span class="riik">United States.</span></span>
-      </div>
-    </div>
-  </section>
+<p>
+<a href="mailto:info@algchemistry.com">
+info@algchemistry.com
+</a>
+</p>
 
-  <section id="contact" class="hele">
-    <div class="raam">
-      <div class="kaardid">
-        <a class="kaart" href="#contact" data-u="ovrat" aria-label="Email Tarvo Nurmeots"><img src="images/tarvo.png" alt="Tarvo Nurmeots, Team Leadership" width="640" height="520"></a>
-        <a class="kaart" href="#contact" data-u="ruhav" aria-label="Email Vahur Kivisikk"><img src="images/vahur.png" alt="Vahur Kivisikk, PR &amp; Partnerships" width="640" height="520"></a>
-        <a class="kaart" href="#contact" data-u="imed" aria-label="Email Demi Vaarask"><img src="images/demi.png" alt="Demi Vaarask, Project &amp; Product Lead" width="640" height="520"></a>
-        <a class="kaart" href="#contact" data-u="anilorak" aria-label="Email Karolina Nõu"><img src="images/karolina.png" alt="Karolina Nõu, R&amp;D, Lead Scientist" width="640" height="520"></a>
-      </div>
-    </div>
-  </section>
+<p>
+<a href="https://algchemistry.com">
+www.algchemistry.com
+</a>
+</p>
 
-  <section id="vapp" class="sygav vapp">
-    <div class="raam">
-      <p class="sonamark">AlgChemistry</p>
-      <img class="sonamark-joon" src="images/vahejoon.svg" alt="" width="323" height="19">
-      <p class="tunnus">Science for Human Evolution</p>
-      <p class="silt autor">&copy; 2026</p>
-    </div>
-  </section>
+</div>
 
-</main>
+</div>
 
-<script>
-/* e-posti aadress pannakse kokku alles klõpsu hetkel: lehe koodis aadressi ei ole */
-function aadress(u){return u.split('').reverse().join('')+'\u0040'+'algchemistry'+'.'+'com'}
-document.querySelectorAll('[data-u]').forEach(function(a){
-  a.addEventListener('click',function(e){e.preventDefault(); location.href='mai'+'lto:'+aadress(a.dataset.u)});
-});
-</script>
 </body>
 </html>
